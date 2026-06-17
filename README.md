@@ -4,13 +4,13 @@
 
 ![Imaginify - AI powered image generator.](/.github/images/img_main.png "Imaginify - AI powered image generator.")
 
-[![Ask Me Anything!](https://flat.badgen.net/static/Ask%20me/anything?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy "Ask Me Anything!")
-[![GitHub license](https://flat.badgen.net/github/license/sanidhyy/imaginify?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/blob/main/LICENSE "GitHub license")
-[![Maintenance](https://flat.badgen.net/static/Maintained/yes?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/commits/main "Maintenance")
-[![GitHub branches](https://flat.badgen.net/github/branches/sanidhyy/imaginify?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/branches "GitHub branches")
-[![Github commits](https://flat.badgen.net/github/commits/sanidhyy/imaginify?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/commits "Github commits")
-[![GitHub issues](https://flat.badgen.net/github/issues/sanidhyy/imaginify?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/issues "GitHub issues")
-[![GitHub pull requests](https://flat.badgen.net/github/prs/sanidhyy/imaginify?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/imaginify/pulls "GitHub pull requests")
+[![Ask Me Anything!](https://flat.badgen.net/static/Ask%20me/anything?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921 "Ask Me Anything!")
+[![GitHub license](https://flat.badgen.net/github/license/Oshima-921/imaginify?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/blob/main/LICENSE "GitHub license")
+[![Maintenance](https://flat.badgen.net/static/Maintained/yes?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/commits/main "Maintenance")
+[![GitHub branches](https://flat.badgen.net/github/branches/Oshima-921/imaginify?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/branches "GitHub branches")
+[![Github commits](https://flat.badgen.net/github/commits/Oshima-921/imaginify?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/commits "Github commits")
+[![GitHub issues](https://flat.badgen.net/github/issues/Oshima-921/imaginify?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/issues "GitHub issues")
+[![GitHub pull requests](https://flat.badgen.net/github/prs/Oshima-921/imaginify?icon=github&color=black&scale=1.01)](https://github.com/Oshima-921/imaginify/pulls "GitHub pull requests")
 [![Netlify Status](https://api.netlify.com/api/v1/badges/934abd2a-920b-4a40-9940-d8850c9d47bf/deploy-status)](https://ai-imaginify.netlify.app/ "Netlify Status")
 
 <!-- Table of Contents -->
@@ -269,8 +269,8 @@ Useful resources and dependencies that are used in Imaginify.
 
 ## :rocket: Follow Me
 
-[![Follow Me](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy "Follow Me")
-[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%2Fimaginify "Tweet about this project")
+[![Follow Me](https://img.shields.io/github/followers/Oshima-921?style=social&label=Follow&maxAge=2592000)](https://github.com/Oshima-921 "Follow Me")
+[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_Oshima-921)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2FOshima-921%2Fimaginify "Tweet about this project")
 
 ## :books: Learn More
 
@@ -293,11 +293,11 @@ You can also give this repository a star to show more people and they can use th
 
 ## :star2: Star History
 
-<a href="https://star-history.com/#sanidhyy/imaginify&Timeline">
+<a href="https://star-history.com/#Oshima-921/imaginify&Timeline">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=sanidhyy/imaginify&type=Timeline&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=sanidhyy/imaginify&type=Timeline" />
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=sanidhyy/imaginify&type=Timeline" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Oshima-921/imaginify&type=Timeline&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Oshima-921/imaginify&type=Timeline" />
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Oshima-921/imaginify&type=Timeline" />
 </picture>
 </a>
 
